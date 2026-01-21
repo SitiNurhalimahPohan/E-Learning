@@ -1,0 +1,35 @@
+/* Body dan Font */
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+}
+
+/* Background Login Gradasi */
+#loginPage {
+    background: linear-gradient(135deg, #0d6efd 0%, #0043a8 100%);
+}
+
+/* Kartu Materi Hover Effect */
+.card-materi {
+    transition: all 0.3s ease;
+    border: 1px solid transparent !important;
+}
+
+.card-materi:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    border-color: #0d6efd !important;
+}
+
+/* Desain Warna Subtitle (Sesuai yang tadi) */
+.bg-warning-subtle { background-color: #fff3cd !important; }
+.bg-primary-subtle { background-color: #cfe2ff !important; }
+
+/* Custom Modal Radius */
+.modal-content {
+    border-radius: 25px !important;
+}
+
+/* List Style dalam Modal */
+.list-unstyled li {
+    padding: 4px 0;
+}
